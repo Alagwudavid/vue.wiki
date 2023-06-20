@@ -1,5 +1,5 @@
 Welcome to the vue wiki!
-## understanding vue
+## Vue 101
 - started vue framework tutorial on laracast.com
 ## getting started
 + text counter
